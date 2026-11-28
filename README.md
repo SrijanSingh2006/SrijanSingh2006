@@ -3,9 +3,9 @@
   <img src="./assets/profile-banner.svg" width="100%" alt="Srijan Singh · Software engineering · SRMIST, Chennai">
 </picture>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-176B58?style=for-the-badge)](https://srijansingh2006.github.io/PERSONAL-PORFOLIO-WEBSITE/) [![Résumé PDF](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-273D53?style=for-the-badge)](https://srijansingh2006.github.io/PERSONAL-PORFOLIO-WEBSITE/Srijan_Singh_Resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/srijan-singh-999a552a9)
+[![Portfolio](https://img.shields.io/badge/Portfolio-176B58?style=for-the-badge)](https://srijansingh2006.github.io/PERSONAL-PORFOLIO-WEBSITE/) [![BITCS SD résumé (PDF)](https://img.shields.io/badge/R%C3%A9sum%C3%A9-BITCS%20SD-273D53?style=for-the-badge)](https://srijansingh2006.github.io/PERSONAL-PORFOLIO-WEBSITE/Srijan_Singh_Resume.pdf?v=bitcs-sd) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/srijan-singh-999a552a9)
 
-I’m a computer science student at SRMIST building web and mobile apps, backend services, and tools for working with data. My internships have covered full-stack development, data quality, and software and AI evaluation.
+I’m a computer science student at SRMIST. I build web and mobile apps, backend services, and tools for working with data and machine learning. I’m open to software development (SDE), AI/ML, and other technical roles.
 
 ## Featured projects and tasks
 
